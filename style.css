@@ -22,13 +22,38 @@ body {
  height: 400px;
  margin: auto;
  border: 5px solid black;
- background:url(https://www.shutterstock.com/image-photo/water-waves-dusk-light-reflection-260nw-2464312911.jpg);
+ background:url(Sky\ Night.jpeg);
  background-size:cover;
+ background-position: 0px -350px;
  overflow: hidden; /* contain objects "on-screen"; */
 }
-#sky {
-    background: linear-gradient( rgb(19, 25, 58), rgb(25, 34, 101));
-    height: 300px;
-   
+#boat {
+    position: relative;
+    top: 35px;
+    left:95px;
+    height:300px;
+    z-index:30;
 }
+#repunzel {
+    position: relative;
+    width:300px;
+    top:-160px;
+    left:140px;
+    z-index:20;
+    animation: move-rep 5s infinite ease-in;
+    display:inline-block;
 
+}
+#flynn {
+    position:relative;
+    width:300px;
+    top:-325px;
+    left:85px;
+}
+#lantern1  {
+ Position: relative;
+ width:40px;
+ top:-355px;
+ left:-38px;
+ 
+}
